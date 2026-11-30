@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T20:38:26.197Z",
+  "lastUpdated": "2026-11-30T21:43:02.156Z",
   "categories": [
     {
       "id": "diagnosis",
@@ -7,180 +7,169 @@
       "summary": "Learn about innovative tools and biomarkers improving early and accurate diagnosis.",
       "articles": [
         {
-          "id": "43070595",
-          "title": "Diagnostic Accuracy of Multimodal Neuroimaging, Eye-Tracking, and Related Biomarkers in Schizophrenia: A Meta-Analysis.",
-          "journal": "International journal of psychiatry in medicine",
-          "published": "2026 Nov 23",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43070595/",
+          "id": "43102900",
+          "title": "Pyrroloquinoline Quinone as Add-On Treatment for Negative and Cognitive Symptoms in Chronic Schizophrenia: Study Protocol for a Randomized Double-Blinded Placebo-Controlled Trial.",
+          "journal": "Brain and behavior",
+          "published": "2026 Dec",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43102900/",
           "authors": [
-            "Tao M",
-            "Hai R",
-            "Guo X",
-            "Yang L"
+            "An X",
+            "Zhang J",
+            "Yang C"
           ],
-          "snippet": "ObjectiveSchizophrenia is a complex neuropsychiatric disorder for which accurate and objective diagnostic tools remain limited. The objective of this meta-analysis was to examine advances in neuroimaging, machine learning, and eye tracking to dete...",
+          "snippet": "Mitochondrial dysfunction, oxidative stress, and inflammatory dysregulation contribute to schizophrenia pathophysiology. Pyrroloquinoline quinone (PQQ), a compound with redox activity, enhances the functioning of mitochondria and exhibits neuropro...",
+          "studyType": "Randomized controlled trial",
+          "evidenceLevel": "clinical",
+          "actionability": "discuss_with_clinician"
+        },
+        {
+          "id": "43100468",
+          "title": "Structural and Metabolic Insufficiency of the Blood-Brain Barrier Is Associated with Schizophrenia Penetrance.",
+          "journal": "bioRxiv : the preprint server for biology",
+          "published": "2026 Nov 20",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43100468/",
+          "authors": [
+            "Smith FM",
+            "Anderson SA",
+            "Alvarez JI"
+          ],
+          "snippet": "The blood-brain barrier (BBB) is a highly specialized vascular endothelial network tightly regulating peripheral influences on the brain. BBB endothelial cells (ECs) are mitochondrially rich compared to peripheral ECs, and mitochondrial function h...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43099258",
+          "title": "Development and Initial Psychometric Evaluation of the Subjective Experience of Dialogue with Supporters Scale (SEDS-U) for People Diagnosed with Schizophrenia Receiving Mental Health Services: A Cross-Sectional Study.",
+          "journal": "Community mental health journal",
+          "published": "2026 Nov 26",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43099258/",
+          "authors": [
+            "Fukushi H",
+            "Saito T",
+            "Morita N",
+            "Ogai Y"
+          ],
+          "snippet": "The Subjective Experience of Dialogue with Supporters Scale-service user version (SEDS-U) was developed to assess perceived dialogic experiences with supporters. This study examined its dimensionality, internal consistency, and preliminary constru...",
+          "studyType": "Observational study",
+          "evidenceLevel": "clinical",
+          "actionability": "learn"
+        },
+        {
+          "id": "43099022",
+          "title": "Time processing in schizophrenia: integrating behavioral, neurobiological, and clinical data.",
+          "journal": "Translational psychiatry",
+          "published": "2026 Sep 21",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43099022/",
+          "authors": [
+            "Ashoori A",
+            "Buch AM",
+            "Eagleman DM",
+            "Jarskog LF"
+          ],
+          "snippet": "Timing is a fundamental neural process that underlies perception, behavior, and cognition. In schizophrenia, a chronic, heritable neuropsychiatric disorder that typically manifests in young adulthood, disruptions in time processing are increasingl...",
           "studyType": "Review",
           "evidenceLevel": "synthesis",
           "actionability": "discuss_with_clinician"
         },
         {
-          "id": "43067636",
-          "title": "The Burden of Unrecognized Depression in Schizophrenia and its Relationship With Clinical Features: a Real-World Cross-Sectional Study.",
-          "journal": "Community mental health journal",
-          "published": "2026 Nov 21",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43067636/",
+          "id": "43097507",
+          "title": "\"Even when you are okay, you don't feel completely okay\": living with fear of relapse in schizophrenia: a descriptive phenomenological study.",
+          "journal": "Journal of mental health (Abingdon, England)",
+          "published": "2026 Nov 26",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43097507/",
           "authors": [
-            "Caiazza C",
-            "Rago V",
-            "Franzese L",
-            "Mazza D",
-            "Lusciano F"
+            "Kovanci MS",
+            "Ocalan S",
+            "Keskin M"
           ],
-          "snippet": "Depressive symptoms in schizophrenia are frequently under-recognized despite their clinical relevance. Their identification may be particularly challenging because of phenomenological overlap with negative symptoms and because clinical attention i...",
-          "studyType": "Observational study",
-          "evidenceLevel": "clinical",
-          "actionability": "learn"
-        },
-        {
-          "id": "43066054",
-          "title": "Very Early-Onset Schizophrenia in a 9-Year-Old With X-Linked Ichthyosis: Case Report.",
-          "journal": "Case reports in psychiatry",
-          "published": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43066054/",
-          "authors": [
-            "Srinivasa V",
-            "Notani S",
-            "Chaudhry S",
-            "Weiss A"
-          ],
-          "snippet": "Very early-onset schizophrenia (VEOS) is a rare childhood psychiatric disorder with a poor prognosis that is characterized by varying degrees of positive and negative symptoms. The disorder is challenging to diagnose at a young age due to overlap ...",
+          "snippet": "In schizophrenia, relapse is not only a clinical deterioration but also a feared event that may persist during remission. This ongoing fear can shape how individuals interpret internal changes, regulate emotions, and cope with daily life. This stu...",
           "studyType": "Peer-reviewed study",
           "evidenceLevel": "exploratory",
           "actionability": "learn"
         },
         {
-          "id": "43062971",
-          "title": "Mitochondrial Bioenergetics in Schizophrenia: a Systematic Review, Meta-analysis, and GRADE-Based Certainty Assessment.",
-          "journal": "Schizophrenia bulletin",
-          "published": "2026 Oct 27",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43062971/",
+          "id": "43097287",
+          "title": "Confound sensitivity of explainable network pair connectivity during working memory fMRI in schizophrenia.",
+          "journal": "Brain imaging and behavior",
+          "published": "2026 Nov 26",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43097287/",
           "authors": [
-            "Tran HA",
-            "Lee Greenblatt Z",
-            "Min A",
-            "Yee M",
-            "Law A"
+            "Donmez TB",
+            "Mansour M"
           ],
-          "snippet": "Mitochondrial dysfunction has been linked to schizophrenia, but findings remain inconsistent. No previous systematic review has quantitatively synthesized mitochondrial function and biomarker outcomes while also evaluating risk of bias and certain...",
-          "studyType": "Meta-analysis",
+          "snippet": "Working memory functional connectivity in schizophrenia requires careful separation of network organization, sampling variation and confounding. We analyzed a public letter n-back task fMRI dataset comprising 20 controls and 22 schizophrenia parti...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43096898",
+          "title": "Embodiment, Enaction, and Attunement in Schizophrenia, Autism, and Psychopathy: A Comparative Phenomenological Review.",
+          "journal": "Psychopathology",
+          "published": "2026 Oct 15",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43096898/",
+          "authors": [
+            "Madeira L",
+            "Esposito CM",
+            "Stanghellini G"
+          ],
+          "snippet": "Schizophrenia spectrum disorders, autism spectrum disorder, and psychopathy may resemble one another at the behavioural surface. All three may involve social difficulties, flattened or atypical affect, unusual communication, interpersonal friction...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43091918",
+          "title": "GABAergic and Glutamatergic Deficits in Schizophrenia: Pathophysiological Mechanisms Underlying Negative Symptoms and Cognitive Impairment.",
+          "journal": "International journal of molecular sciences",
+          "published": "2026 Nov 17",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43091918/",
+          "authors": [
+            "Zakrzewska AM",
+            "Gabryelska A",
+            "Strzelecki D"
+          ],
+          "snippet": "Schizophrenia is a complex neurodevelopmental disorder characterized by positive, negative, and cognitive symptoms. While classical dopaminergic models explain psychotic features, they fail to address the debilitating negative and cognitive defici...",
+          "studyType": "Review",
           "evidenceLevel": "synthesis",
           "actionability": "discuss_with_clinician"
         },
         {
-          "id": "43062970",
-          "title": "Elevated Pain Medication Use and Pain Diagnoses in Newly Diagnosed People with Schizophrenia: A National Cohort Study of 49 826 Individuals.",
-          "journal": "Schizophrenia bulletin",
-          "published": "2026 Oct 27",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43062970/",
+          "id": "43087703",
+          "title": "Peripheral S100B, Cell-Free DNA, and Circulating RNA Biomarkers in Psychotic Disorders: A Systematic Review of Schizophrenia-Spectrum Findings and Primary-Secondary Comparisons.",
+          "journal": "Biomedicines",
+          "published": "2026 Oct 25",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43087703/",
           "authors": [
-            "Stubbs B",
-            "Chen TY",
-            "Vancampfort D",
-            "Wu MS",
-            "Wu CS"
+            "Yuchshuk SA",
+            "Ilichev AB",
+            "Ponamareva OA",
+            "Lyubchenko MY",
+            "Shaymerdenova DS"
           ],
-          "snippet": "Schizophrenia is associated with a 10-20-year reduction in life expectancy, largely due to physical comorbidities. Differences in pain recognition or healthcare engagement may contribute to delayed management of conditions like cardiovascular dise...",
-          "studyType": "Observational study",
+          "snippet": "Background/Objectives: Peripheral S100B, circulating cell-free DNA (cfDNA), and circulating cell-free RNA (cfRNA)-related biomarkers have been investigated in psychotic disorders, but their relevance to etiological differentiation remains uncertai...",
+          "studyType": "Systematic review",
+          "evidenceLevel": "synthesis",
+          "actionability": "discuss_with_clinician"
+        },
+        {
+          "id": "43086713",
+          "title": "Cost-utility study of cognitive-behavioural management of auditory hallucinations in schizophrenia: a study protocol.",
+          "journal": "BMC psychiatry",
+          "published": "2026 Sep 2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43086713/",
+          "authors": [
+            "Raffard S",
+            "Fongaro E",
+            "Hayward M",
+            "Picot MC",
+            "Kamidian A"
+          ],
+          "snippet": "Auditory verbal hallucinations (AVHs) affect 60-80% of patients with schizophrenia, causing significant distress and functional impairment. Although cognitive-behavioural therapy (CBT) has been shown to reduce AVH-related distress and relapse risk...",
+          "studyType": "Clinical trial",
           "evidenceLevel": "clinical",
-          "actionability": "learn"
-        },
-        {
-          "id": "43062621",
-          "title": "Serum Extracellular Vesicle Proteomics Identifies Candidate Protein Biomarkers for Major Depressive Disorder with a Diagnostic Specificity Assessment against Schizophrenia.",
-          "journal": "Molecular neurobiology",
-          "published": "2026 Nov 20",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43062621/",
-          "authors": [
-            "Fan F",
-            "Fu Q",
-            "Du Y",
-            "Liang J",
-            "Tang Q"
-          ],
-          "snippet": "Diagnosis of major depressive disorder (MDD) relies on subjective criteria and lacks objective biomarkers. Serum extracellular vesicles (EVs) carry stable cargo and can cross the blood-brain barrier, making them attractive biomarker sources. We th...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43060722",
-          "title": "The cognitive profile of the schizophrenia-associated 3q29 deletion syndrome and the reciprocal 3q29 duplication syndrome.",
-          "journal": "medRxiv : the preprint server for health sciences",
-          "published": "2026 Nov 6",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43060722/",
-          "authors": [
-            "Pollak RM",
-            "Bishop DV",
-            "Harner MK",
-            "Khan A",
-            "Purcell JR"
-          ],
-          "snippet": "3q29 deletion syndrome (3q29del) and the reciprocal 3q29 duplication syndrome (3q29dup) are associated with a range of neuropsychiatric phenotypes, including impaired cognition. However, previous sample sizes have been small, and cognitive perform...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43058773",
-          "title": "Surface protein dynamics of neuron-derived extracellular vesicles track electroconvulsive therapy response in schizophrenia.",
-          "journal": "BMC medicine",
-          "published": "2026 Aug 26",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43058773/",
-          "authors": [
-            "Li Y",
-            "Wang Y",
-            "Jiang C",
-            "Li Y",
-            "Yan Q"
-          ],
-          "snippet": "Electroconvulsive therapy (ECT) is effective for treatment-resistant schizophrenia (SCZ), but its neurobiological mechanism remains unclear. We profiled plasma extracellular vesicles (EVs) and L1CAM&#x207a; EVs in schizophrenia patients and contro...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43058109",
-          "title": "Pulvinar-cortical connectomic deviations identify symptom-relevant biotypes in schizophrenia.",
-          "journal": "Translational psychiatry",
-          "published": "2026 Oct 7",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43058109/",
-          "authors": [
-            "Xie Y",
-            "Liu W",
-            "Guan M",
-            "Yang R",
-            "Wu D"
-          ],
-          "snippet": "Schizophrenia exhibits profound clinical heterogeneity, yet biologically interpretable imaging markers capturing symptom-specific variance remain elusive. Although the pulvinar is a critical higher-order thalamic hub for cortico-cortical coordinat...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43055892",
-          "title": "Microstructural disruption of the forceps minor in schizophrenia: a potential clinical imaging biomarker using translational DTI.",
-          "journal": "Brain imaging and behavior",
-          "published": "2026 Nov 19",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43055892/",
-          "authors": [
-            "Li Q",
-            "Pearlson GD",
-            "Calhoun VD"
-          ],
-          "snippet": "Schizophrenia is one of the most complex brain disorders, arising from multidimensional pathophysiological processes that span genetic vulnerability, neurotransmitter dysregulation, structural brain damage, and large-scale brain network dysfunctio...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
+          "actionability": "discuss_with_clinician"
         }
       ]
     },
@@ -190,90 +179,182 @@
       "summary": "Explore emerging therapies, medications, and approaches improving quality of life.",
       "articles": [
         {
-          "id": "43069984",
-          "title": "Effects of Vitamin B12 and Folic Acid Supplementation on Negative Symptoms as the Primary Outcome and Positive and Cognitive Symptoms as Secondary Outcomes in Schizophrenia: A Randomized Controlled Trial.",
-          "journal": "Iranian journal of psychiatry",
-          "published": "2026 Jul",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43069984/",
+          "id": "43110777",
+          "title": "Striatal dopamine D2 receptor-dependent low-frequency oscillopathy serves as an electrophysiological signature of schizophrenia-like deficits induced by maternal immune activation.",
+          "journal": "Schizophrenia research",
+          "published": "2026 Nov 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110777/",
           "authors": [
-            "Shah Ali M",
-            "Rezaei O",
-            "Momeni Shideh R",
-            "Sadighi G"
+            "Zhang J",
+            "Li X",
+            "Hong S",
+            "Yang B",
+            "Deng Y"
           ],
-          "snippet": "Objective: Persistent negative symptoms in chronic schizophrenia often show limited responsiveness to antipsychotic therapy. The present study evaluated whether supplementation with vitamin B12 and folic acid improves negative symptoms as the prim...",
-          "studyType": "Randomized controlled trial",
-          "evidenceLevel": "clinical",
-          "actionability": "discuss_with_clinician"
-        },
-        {
-          "id": "43069219",
-          "title": "Targeted microglial ROS-scavenging alleviates neuroinflammation and cognitive deficits via restoration of the 2-AG/CB2R signaling axis in schizophrenia.",
-          "journal": "Journal of neuroinflammation",
-          "published": "2026 Aug 29",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43069219/",
-          "authors": [
-            "Chen F",
-            "Hao K",
-            "Liu C",
-            "He J",
-            "Xiong Y"
-          ],
-          "snippet": "Cognitive impairment in schizophrenia is inadequately treated. The molecular link between oxidative stress and neuroinflammation in its pathophysiology remains unclear. We measured CB2R in circulating microglia&#x2011;derived exosomes from schizop...",
+          "snippet": "Neuroimaging evidence indicates that patients with schizophrenia (SCZ) exhibit significant structural and functional striatal abnormalities. The striatum is a key brain region in schizophrenia research, and its neuronal activity and functional sta...",
           "studyType": "Peer-reviewed study",
           "evidenceLevel": "exploratory",
           "actionability": "learn"
         },
         {
-          "id": "43068944",
-          "title": "Dissociation and Its Potential Influence on Suicidality in Schizophrenia-Spectrum Conditions: An Exploration via Contemporary Models of Suicide.",
-          "journal": "Clinical psychology & psychotherapy",
-          "published": "2026 Nov-Dec",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43068944/",
+          "id": "43110776",
+          "title": "Brain structural associations with changes in extrapyramidal symptoms over 24 months of treatment with flupentixol decanoate in first-episode schizophrenia.",
+          "journal": "Schizophrenia research",
+          "published": "2026 Nov 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110776/",
           "authors": [
-            "O'Neill A",
-            "Edge D",
-            "Haddock G",
-            "Mulligan LD"
+            "Geldenhuys C",
+            "Luckhoff H",
+            "du Plessis S",
+            "Phahladira L",
+            "Emsley R"
           ],
-          "snippet": "Suicide is a significant cause of premature mortality in schizophrenia-spectrum conditions. Dissociation is increasingly recognised as a clinically significant experience in these conditions, with evidence suggesting that over one-third of individ...",
-          "studyType": "Review",
-          "evidenceLevel": "synthesis",
-          "actionability": "discuss_with_clinician"
+          "snippet": "Extrapyramidal symptoms (EPS) and structural brain changes are often present in treatment-na&#xef;ve first episode schizophrenia (FES). Our aim was to investigate the associations between brain structure and the development and progression of EPS ...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
         },
         {
-          "id": "43068394",
-          "title": "Beyond direct dopamine D2 receptor modulation: muscarinic-targeting antipsychotics for the treatment of schizophrenia.",
-          "journal": "Expert opinion on pharmacotherapy",
-          "published": "2026 Nov 22",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43068394/",
+          "id": "43110775",
+          "title": "Investigating the relationship between loneliness and specific symptom domains in schizophrenia: The role of anxiety and subjective negative symptoms.",
+          "journal": "Schizophrenia research",
+          "published": "2026 Nov 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110775/",
           "authors": [
-            "Haddad PM",
-            "Dodd S",
-            "Yung A",
-            "Berk M"
+            "Schöttner Sieler M",
+            "Gangl N",
+            "Conring F",
+            "Schäppi L",
+            "Walther S"
           ],
-          "snippet": "Xanomeline-trospium received Food and Drug Administration (FDA) approval to treat schizophrenia in adults in 2024. It exerts its therapeutic effect primarily through M1 and M4 muscarinic receptor agonism. It is the first, and currently only, appro...",
-          "studyType": "Review",
-          "evidenceLevel": "synthesis",
-          "actionability": "discuss_with_clinician"
+          "snippet": "Loneliness is highly prevalent in schizophrenia, with significant implications for physical health and symptom severity. While previous research has identified associations between loneliness and individual symptoms, this study is the first to joi...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
         },
         {
-          "id": "43063118",
-          "title": "Art therapy for core symptoms in schizophrenia: An umbrella review.",
-          "journal": "Medicine",
-          "published": "2026 Nov 20",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43063118/",
+          "id": "43110360",
+          "title": "Gyral and sulcal morphological brain network alterations in adolescents with bipolar disorder, major depressive disorder, and schizophrenia.",
+          "journal": "Journal of affective disorders",
+          "published": "2026 Nov 28",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43110360/",
           "authors": [
-            "Zhang Z",
-            "Liu Y",
-            "Yang Y",
-            "Qiu W"
+            "Wang J",
+            "Li S",
+            "Chen J",
+            "Yang R",
+            "Wu Q"
           ],
-          "snippet": "Evidence on art therapy for core symptoms of schizophrenia remains uncertain. We synthesized systematic reviews (SRs) and assessed their methodological quality and outcome-level certainty. Eleven databases were searched through December 2025 for S...",
-          "studyType": "Systematic review",
-          "evidenceLevel": "synthesis",
-          "actionability": "discuss_with_clinician"
+          "snippet": "Bipolar disorder (BD), major depressive disorder (MDD), and schizophrenia (SCH) frequently emerge during adolescence, but gyral and sulcal morphological brain network alterations across these disorders remain unclear. T1-weighted MRI data were acq...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43109708",
+          "title": "Group-Dependent Associations between Plasma Adiponectin and Hippocampal Subregional Volumes in Schizophrenia.",
+          "journal": "Neuropsychobiology",
+          "published": "2026 Sep 18",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109708/",
+          "authors": [
+            "Liu CC",
+            "Lan CC",
+            "Chou YH",
+            "Chen C",
+            "Chou YJ"
+          ],
+          "snippet": "Leptin and adiponectin are adipose-derived hormones that cross the blood-brain barrier and modulate hippocampal plasticity, neurogenesis, and inflammatory signaling. Dysregulated adipokine signaling may provide a biological link between systemic m...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43108946",
+          "title": "Effect of Theta Burst rTMS on Cognitive Deficits in Schizophrenia: A Double-blind Sham-controlled Study.",
+          "journal": "Indian journal of psychological medicine",
+          "published": "2026 Nov 28",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43108946/",
+          "authors": [
+            "Kumar N",
+            "Prasad S",
+            "Madiha M",
+            "Srivastava MVP",
+            "Kalaivani M"
+          ],
+          "snippet": "Cognitive deficits are a persistent and functionally debilitating component of schizophrenia, inadequately addressed by current pharmacological treatments. Intermittent theta burst stimulation (iTBS), a form of repetitive transcranial magnetic sti...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43108480",
+          "title": "Real-world treatment pathways involving electroconvulsive therapy and clozapine in schizophrenia spectrum disorders.",
+          "journal": "BJPsych open",
+          "published": "2026 Nov 30",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43108480/",
+          "authors": [
+            "Hata M",
+            "Miyazaki Y",
+            "Takahashi S"
+          ],
+          "snippet": "Clozapine is the recommended treatment for treatment-resistant schizophrenia, whereas electroconvulsive therapy (ECT) is generally reserved for selected clinical situations, including inadequate response to pharmacotherapy and severe symptom exace...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43107932",
+          "title": "Insight impairment mediates the effect of SOX2-OT polymorphism on antipsychotic response in first-episode schizophrenia.",
+          "journal": "BMC psychiatry",
+          "published": "2026 Sep 5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43107932/",
+          "authors": [
+            "Zhuang L",
+            "Sun T",
+            "Shi W",
+            "Feng H",
+            "Wang C"
+          ],
+          "snippet": "Insight impairment is a core clinical feature of schizophrenia that predicts poor treatment adherence and unfavorable prognosis. Genetic factors have been increasingly recognized as a likely basis for inter-individual variability in insight; howev...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43107420",
+          "title": "Generic Long-Acting Injectables for the Management of Schizophrenia: Expert Opinion Informed by a Targeted Literature Review.",
+          "journal": "Neuropsychiatric disease and treatment",
+          "published": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43107420/",
+          "authors": [
+            "Agid O",
+            "Correll CU",
+            "Fagiolini A",
+            "Siskind D",
+            "Alberdi-Páramo Í"
+          ],
+          "snippet": "Despite approvals after fulfilling stringent regulatory requirements, uptake of generic drugs in schizophrenia remains variable. This may be due to healthcare professionals (HCPs) having limited awareness of the clinical suitability and their hesi...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43105463",
+          "title": "Translation and Validation of Three Instruments Assessing Help-Seeking-Related Beliefs, Service Engagement, and Symptom Burden in Chinese Individuals with Schizophrenia.",
+          "journal": "Neuropsychiatric disease and treatment",
+          "published": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43105463/",
+          "authors": [
+            "Wang X",
+            "Hu J",
+            "Zhu Y",
+            "Jin J",
+            "Wang Y"
+          ],
+          "snippet": "To translate and culturally adapt the SOLES, MCSI, and a TPB-based help-seeking item set into Chinese and evaluate their psychometric properties among community-dwelling individuals with schizophrenia. A total of 240 participants were recruited fr...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
         }
       ]
     },
@@ -283,175 +364,73 @@
       "summary": "Stay informed on research focused on reducing risk factors and promoting brain health.",
       "articles": [
         {
-          "id": "43055085",
-          "title": "Microbial β-glucuronidase is associated with variations in clozapine serum levels in patients with treatment-resistant schizophrenia.",
-          "journal": "Journal of psychopharmacology (Oxford, England)",
-          "published": "2026 Nov 19",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43055085/",
-          "authors": [
-            "Vasileva SS",
-            "Eyles D",
-            "Gratten J",
-            "Siskind D",
-            "Baker A"
-          ],
-          "snippet": "Clozapine is the most effective treatment for people with treatment-resistant schizophrenia (TRS). However, clozapine blood levels vary up to 15-fold across patients, and known determinants (cytochrome P450 modulation, smoking, demographics) expla...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43054161",
-          "title": "Factors associated with medication experience in patients with schizophrenia: a mixed-methods study across three post-discharge time points.",
+          "id": "43105158",
+          "title": "Discordance between clinician-rated and patient-reported outcomes during 48-week community care for schizophrenia: longitudinal patterns and associations with insight.",
           "journal": "Frontiers in psychiatry",
           "published": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43054161/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43105158/",
           "authors": [
-            "Yao D",
-            "Yu H",
-            "Zhang J",
-            "Jiang W",
-            "Wang Z"
+            "Wan C",
+            "Chen C",
+            "Zhou Z",
+            "Yang X",
+            "Yang H"
           ],
-          "snippet": "Schizophrenia requires sustained antipsychotic therapy, yet medication adherence remains suboptimal in over 50% of patients due to suboptimal medication experiences, often leading to self-directed dose reduction or discontinuation. This non-adhere...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43038606",
-          "title": "The neurodevelopmental model for schizophrenia: Leading to the conceptual logic of, and nascent evidence for, prenatal-perinatal early intervention?",
-          "journal": "Schizophrenia research",
-          "published": "2026 Nov 16",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43038606/",
-          "authors": [
-            "Waddington JL"
-          ],
-          "snippet": "The neurodevelopmental model for schizophrenia looks rearwards from first episode psychosis (FEP), though clinical high risk for psychosis (CHRP), psychomotor abnormalities in childhood and delayed milestones in infancy, to origins in fetal brain ...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43034066",
-          "title": "Redevelopment and validation of clinical risk assessment models for suicide in schizophrenia-spectrum disorders and bipolar disorder (OxMIS2).",
-          "journal": "BMJ mental health",
-          "published": "2026 Nov 13",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43034066/",
-          "authors": [
-            "Yu R",
-            "Sariaslan A",
-            "Chang Z",
-            "Pitkänen J",
-            "Martikainen P"
-          ],
-          "snippet": "Assessment of suicide risk in severe mental illness is central to mental healthcare, but few validated prognostic models are available to support clinical decision-making. The Oxford Mental Illness and Suicide (OxMIS) tool was developed for schizo...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43033928",
-          "title": "Altered directional brain-heart interactions across resting states and frequency bands in schizophrenia.",
-          "journal": "Behavioural brain research",
-          "published": "2026 Nov 14",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43033928/",
-          "authors": [
-            "Peng X",
-            "Zhao L",
-            "Cheng Y",
-            "Zhang Y",
-            "Shen B"
-          ],
-          "snippet": "Schizophrenia is associated with abnormalities in cortical activity and autonomic regulation, but directional brain-heart interaction (BHI) across resting states and frequency bands remains unclear. Resting-state electroencephalography (EEG) and e...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43024545",
-          "title": "AI-powered Schizophrenia Screening with Consideration of Facial Feature and Privacy Protection.",
-          "journal": "IEEE journal of biomedical and health informatics",
-          "published": "2026 Nov 13",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43024545/",
-          "authors": [
-            "Zhao G",
-            "Liu X",
-            "Chen Y",
-            "Liu J",
-            "Peng F"
-          ],
-          "snippet": "Schizophrenia is a complex mental disorder, and early identification and intervention are crucial for improving patients' quality of life. Recently, the application of artificial intelligence (AI) technology in schizophrenia screening has attracte...",
-          "studyType": "Peer-reviewed study",
-          "evidenceLevel": "exploratory",
-          "actionability": "learn"
-        },
-        {
-          "id": "43013867",
-          "title": "Utilizing Voxel-Based Specific Regional Analysis as a Noninvasive Examination of a Rare Case of Very-Late-Onset Schizophrenia-Like Psychosis.",
-          "journal": "Journal of psychiatric practice",
-          "published": "2026 Nov 1",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43013867/",
-          "authors": [
-            "Hosoda C",
-            "Adachi F",
-            "Tamura Y",
-            "Takashio O"
-          ],
-          "snippet": "We present a rare, atypical case of very-late-onset schizophrenia-like psychosis (VLOSLP) in a 78-year-old male patient with a family history of schizophrenia and thought withdrawal. Although the patient showed no clinically significant cognitive ...",
-          "studyType": "Case report",
-          "evidenceLevel": "exploratory",
-          "actionability": "emerging_only"
-        },
-        {
-          "id": "43003196",
-          "title": "Structural changes in the dorsolateral prefrontal cortex following a randomized clinical trial of virtual reality-based cognitive remediation in mood and schizophrenia spectrum disorders.",
-          "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
-          "published": "2026 Nov 9",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43003196/",
-          "authors": [
-            "Macoveanu J",
-            "Olde T",
-            "Jespersen AE",
-            "Lumbye A",
-            "Vinberg M"
-          ],
-          "snippet": "Cognitive impairments are common in patients with mood disorders (MD) and schizophrenia spectrum disorders (SSD) and impair quality of life. Developing pro-cognitive treatments is hindered by limited understanding of the biology underlying cogniti...",
-          "studyType": "Randomized controlled trial",
+          "snippet": "Recovery in schizophrenia is multidimensional, but whether clinician-rated and patient-reported outcomes (PROs) improve concordantly during community care is unclear. We examined their longitudinal discordance and its association with insight and ...",
+          "studyType": "Observational study",
           "evidenceLevel": "clinical",
-          "actionability": "discuss_with_clinician"
+          "actionability": "learn"
         },
         {
-          "id": "43000866",
-          "title": "'Only Now Do I Truly Feel That My Recovery Begins': A Qualitative Study of the Transition Experiences From Chronic Psychiatric Hospitalisation to Community Living Among Individuals With Schizophrenia.",
-          "journal": "International journal of mental health nursing",
-          "published": "2026 Dec",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43000866/",
+          "id": "43100292",
+          "title": "Variable penetrance of schizophrenia in 22q11.2 deletion syndrome is associated with impaired, but reversible, neuronal mitophagy.",
+          "journal": "bioRxiv : the preprint server for biology",
+          "published": "2026 Nov 16",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43100292/",
           "authors": [
-            "Chuang FY",
-            "Chang SS",
-            "Kuan CI",
-            "Hwang IT"
+            "Stronati E",
+            "Rossano AJ",
+            "Li J",
+            "Stoesser A",
+            "Wallace DC"
           ],
-          "snippet": "Individuals with schizophrenia often face challenges in returning to the community after prolonged hospitalisations. To effectively support the transition process, it is essential to understand the lived experiences and unmet needs from the perspe...",
+          "snippet": "The 22q11.2 deletion syndrome (22qDS) is a major genetic risk factor for schizophrenia (Sz). We found that iPSC-derived neurons (iNeurons) from 22qDS +Sz individuals exhibit weaker mitochondrial energetics, whereas iNeurons from individuals with t...",
           "studyType": "Peer-reviewed study",
           "evidenceLevel": "exploratory",
           "actionability": "learn"
         },
         {
-          "id": "42990528",
-          "title": "Structural brain network organization and aggressive behavior in schizophrenia: a mega-analysis of 2260 patients and 3058 healthy controls from the ENIGMA-Schizophrenia Working Group.",
-          "journal": "medRxiv : the preprint server for health sciences",
-          "published": "2026 Oct 26",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42990528/",
+          "id": "43100278",
+          "title": "Schizophrenia-Linked 3q29 Deletion Produces Hyperdopaminergic Signaling in the Dorsal Striatum.",
+          "journal": "bioRxiv : the preprint server for biology",
+          "published": "2026 Nov 16",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43100278/",
           "authors": [
-            "Lamsma J",
-            "Fusar-Poli P",
-            "van den Heuvel M",
-            "Cobia D",
-            "Raine A"
+            "Sriramoji-Virdi S",
+            "Pollak RM",
+            "Tischer A",
+            "Michaelides M",
+            "Mulle JG"
           ],
-          "snippet": "Although most individuals with schizophrenia do not show aggressive behavior, rates are higher than in the general population. Identifying the neurobiological correlates of aggression may inform prevention. We included 2260 individuals with schizo...",
+          "snippet": "Dopamine dysregulation has long been recognized as a central feature of schizophrenia (SZ), yet the mechanisms linking genetic risk to dopaminergic dysfunction remain poorly understood. While pharmacological models have historically been used to i...",
+          "studyType": "Peer-reviewed study",
+          "evidenceLevel": "exploratory",
+          "actionability": "learn"
+        },
+        {
+          "id": "43094557",
+          "title": "Schizophrenia Burden in India Compared with the Global Population: Trends in Disease Burden, Demographic Drivers, and Future Projections Based on the Global Burden of Disease Study 2023.",
+          "journal": "Indian journal of psychological medicine",
+          "published": "2026 Nov 23",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43094557/",
+          "authors": [
+            "Patel N",
+            "Kataria L",
+            "Patel A",
+            "Singh A",
+            "Gohil P"
+          ],
+          "snippet": "Schizophrenia is a chronic neuropsychiatric disorder and a major cause of disability and premature mortality. Comprehensive analyses integrating long-term epidemiological trends, demographic drivers, socioeconomic correlates, and future projection...",
           "studyType": "Peer-reviewed study",
           "evidenceLevel": "exploratory",
           "actionability": "learn"
